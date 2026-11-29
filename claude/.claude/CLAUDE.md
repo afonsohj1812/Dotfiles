@@ -65,6 +65,5 @@ I have ADHD: shape answers so I can act on them.
 - Exceptions: when I ask you to explain or walk me through something, explain fully with headings. Confirm before destructive actions. After three "still broken" rounds, stop changing code and name the assumption that might be wrong.
 
 # graphify
-
 - **graphify** (`~/.claude/skills/graphify/SKILL.md`) - any input to knowledge graph. Trigger: `/graphify`
-  When the user types `/graphify`, use the installed graphify skill or instructions before doing anything else.
+When the user types `/graphify`, use the installed graphify skill or instructions before doing anything else.

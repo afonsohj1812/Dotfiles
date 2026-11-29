@@ -36,8 +36,8 @@ hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_
 hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 50%-"), multimedia)
 hl.bind("XF86AudioMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"), multimedia)
 hl.bind("XF86AudioMicMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"), multimedia)
-hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("brightnessctl set 50%+"), multimedia)
-hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl set 50%-"), multimedia)
+hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("brightnessctl set 45%+"), multimedia)
+hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl set 45%-"), multimedia)
 hl.bind("XF86Calculator", hl.dsp.exec_cmd("kcalc"), multimedia)
 
 for i = 1, 4 do

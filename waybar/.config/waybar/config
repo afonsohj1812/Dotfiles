@@ -1,171 +1,171 @@
 {
-	"name": "main",
-	"reload_style_on_change": true,
-	"margin-top": 8,
-	"margin-left": 4,
-	"margin-right": 4,
-	"margin-bottom": 4,
-	"height": 32,
-	"modules-left": [
-		"custom/weather",
-		"custom/spotify"
-	],
-	"modules-center": [
-		"pulseaudio#microphone",
-		"wireplumber",
-		"network",
-		"hyprland/workspaces#left",
-		"clock",
-		"hyprland/workspaces#right",
-		"battery",
-		"backlight",
-		"tray"
-	],
-	"modules-right": [
-		"idle_inhibitor",
-		"custom/cpu",
-		"custom/memory",
-		"custom/disk",
-		"custom/temperature"
-	],
-	"custom/weather": {
-		"interval": 60,
-		"exec": "~/.config/waybar/scripts/weather.sh",
-		"return-type": "json"
-	},
-	"custom/spotify": {
-		"exec": "~/.config/waybar/scripts/spotify.sh",
-		"restart-interval": 5,
-		"format": " <span size='75%'>{}</span> ",
-		"tooltip": false
-	},
-	"pulseaudio#microphone": {
-		"format": "{format_source}",
-		"format-source": "",
-		"format-source-muted": "",
-		"tooltip": false
-	},
-	"wireplumber": {
-		"format": "{icon}",
-		"format-icons": [
-			"",
-			"",
-			""
-		],
-		"format-muted": "",
-		"tooltip": false
-	},
-	"network": {
-		"interval": 5,
-		"format": "{icon}",
-		"format-icons": {
-			"disconnected": "󰤭",
-			"wifi": [
-				"󰤯",
-				"󰤟",
-				"󰤢",
-				"󰤥",
-				"󰤨"
-			],
-			"ethernet": ""
-		},
-		"tooltip-format": "{essid}"
-	},
-	"hyprland/workspaces#left": {
-		"format": "{icon}",
-		"persistent-workspaces": {
-			"1": [],
-			"2": []
-		},
-		"ignore-workspaces": [
-			"3",
-			"4"
-		],
-		"tooltip": false
-	},
-	"clock": {
-		"format": "{:%H:%M}",
-		"tooltip-format": "{:%A, %d %B %Y}"
-	},
-	"hyprland/workspaces#right": {
-		"format": "{icon}",
-		"persistent-workspaces": {
-			"3": [],
-			"4": []
-		},
-		"ignore-workspaces": [
-			"1",
-			"2"
-		],
-		"tooltip": false
-	},
-	"battery": {
-		"interval": 5,
-		"format": "{icon}",
-		"format-icons": {
-			"default": [
-				"󰁺",
-				"󰁻",
-				"󰁼",
-				"󰁽",
-				"󰁾",
-				"󰁿",
-				"󰂀",
-				"󰂁",
-				"󰂂",
-				"󰁹"
-			],
-			"charging": "󰂄"
-		},
-		"states": {
-			"warning": 20,
-			"critical": 10
-		},
-		"events": {
-			"on-discharging-warning": "brightnessctl -s set 50% && notify-send -u normal -t 10000 -i battery-low 'Low battery!' 'Battery at 20%.'",
-			"on-discharging-critical": "brightnessctl -s set 0% && notify-send -u critical -i battery-empty 'Very Low Battery!' 'Battery at 10%.'"
-		},
-		"tooltip-format": "{capacity}% - {power:.1f}W"
-	},
-	"backlight": {
-		"format": "{icon}",
-		"format-icons": [
-			"󰃞",
-			"󰃟",
-			"󰃠"
-		],
-		"tooltip": false
-	},
-	"tray": {
-		"icon-size": 16,
-		"spacing": 8
-	},
-	"idle_inhibitor": {
-		"format": "{icon}",
-		"format-icons": {
-			"activated": "󱐋",
-			"deactivated": "󰤄"
-		},
-		"tooltip": false
-	},
-	"custom/cpu": {
-		"interval": 2,
-		"return-type": "json",
-		"exec": "~/.config/waybar/scripts/ring.sh cpu"
-	},
-	"custom/memory": {
-		"interval": 5,
-		"return-type": "json",
-		"exec": "~/.config/waybar/scripts/ring.sh memory"
-	},
-	"custom/disk": {
-		"interval": 5,
-		"return-type": "json",
-		"exec": "~/.config/waybar/scripts/ring.sh disk"
-	},
-	"custom/temperature": {
-		"interval": 5,
-		"return-type": "json",
-		"exec": "~/.config/waybar/scripts/ring.sh temp"
-	}
+  "name": "main",
+  "reload_style_on_change": true,
+  "margin-top": 8,
+  "margin-left": 4,
+  "margin-right": 4,
+  "margin-bottom": 4,
+  "height": 32,
+  "modules-left": [
+    "custom/weather",
+    "custom/spotify"
+  ],
+  "modules-center": [
+    "pulseaudio#microphone",
+    "wireplumber",
+    "network",
+    "hyprland/workspaces#left",
+    "clock",
+    "hyprland/workspaces#right",
+    "battery",
+    "backlight",
+    "tray"
+  ],
+  "modules-right": [
+    "idle_inhibitor",
+    "custom/cpu",
+    "custom/memory",
+    "custom/disk",
+    "custom/temperature"
+  ],
+  "custom/weather": {
+    "interval": 60,
+    "exec": "~/.config/waybar/scripts/weather.sh",
+    "return-type": "json"
+  },
+  "custom/spotify": {
+    "exec": "~/.config/waybar/scripts/spotify.sh",
+    "restart-interval": 5,
+    "format": " <span size='75%'>{}</span> ",
+    "tooltip": false
+  },
+  "pulseaudio#microphone": {
+    "format": "{format_source}",
+    "format-source": "",
+    "format-source-muted": "",
+    "tooltip": false
+  },
+  "wireplumber": {
+    "format": "{icon}",
+    "format-icons": [
+      "",
+      "",
+      ""
+    ],
+    "format-muted": "",
+    "tooltip": false
+  },
+  "network": {
+    "interval": 5,
+    "format": "{icon}",
+    "format-icons": {
+      "disconnected": "󰤭",
+      "wifi": [
+        "󰤯",
+        "󰤟",
+        "󰤢",
+        "󰤥",
+        "󰤨"
+      ],
+      "ethernet": ""
+    },
+    "tooltip-format": "{essid}"
+  },
+  "hyprland/workspaces#left": {
+    "format": "{icon}",
+    "persistent-workspaces": {
+      "1": [],
+      "2": []
+    },
+    "ignore-workspaces": [
+      "3",
+      "4"
+    ],
+    "tooltip": false
+  },
+  "clock": {
+    "format": "{:%H:%M}",
+    "tooltip-format": "{:%A, %d %B %Y}"
+  },
+  "hyprland/workspaces#right": {
+    "format": "{icon}",
+    "persistent-workspaces": {
+      "3": [],
+      "4": []
+    },
+    "ignore-workspaces": [
+      "1",
+      "2"
+    ],
+    "tooltip": false
+  },
+  "battery": {
+    "interval": 5,
+    "format": "{icon}",
+    "format-icons": {
+      "default": [
+        "󰁺",
+        "󰁻",
+        "󰁼",
+        "󰁽",
+        "󰁾",
+        "󰁿",
+        "󰂀",
+        "󰂁",
+        "󰂂",
+        "󰁹"
+      ],
+      "charging": "󰂄"
+    },
+    "states": {
+      "warning": 20,
+      "critical": 10
+    },
+    "events": {
+      "on-discharging-warning": "brightnessctl -s set 55% && notify-send -u normal -t 10000 -i battery-low 'Low battery!' 'Battery at 20%.'",
+      "on-discharging-critical": "brightnessctl -s set 10% && notify-send -u critical -i battery-empty 'Very Low Battery!' 'Battery at 10%.'"
+    },
+    "tooltip-format": "{capacity}% - {power:.1f}W"
+  },
+  "backlight": {
+    "format": "{icon}",
+    "format-icons": [
+      "󰃞",
+      "󰃟",
+      "󰃠"
+    ],
+    "tooltip": false
+  },
+  "tray": {
+    "icon-size": 16,
+    "spacing": 8
+  },
+  "idle_inhibitor": {
+    "format": "{icon}",
+    "format-icons": {
+      "activated": "󱐋",
+      "deactivated": "󰤄"
+    },
+    "tooltip": false
+  },
+  "custom/cpu": {
+    "interval": 2,
+    "return-type": "json",
+    "exec": "~/.config/waybar/scripts/ring.sh cpu"
+  },
+  "custom/memory": {
+    "interval": 5,
+    "return-type": "json",
+    "exec": "~/.config/waybar/scripts/ring.sh memory"
+  },
+  "custom/disk": {
+    "interval": 5,
+    "return-type": "json",
+    "exec": "~/.config/waybar/scripts/ring.sh disk"
+  },
+  "custom/temperature": {
+    "interval": 5,
+    "return-type": "json",
+    "exec": "~/.config/waybar/scripts/ring.sh temp"
+  }
 }
